@@ -23,9 +23,27 @@ The Merge PDF function allows an authenticated user to upload multiple PDF docum
     B->>B: web app shows a view with a list of PDF files
     alt change sequence
       A->>B: User changes the file
+      B-->>B: web app updates the file list
     else remove a file
       A->>B: User clicks on the Remove icon on the PDF file
+      B-->>B: web app updates the file list
     else add a file
       A->>B: User clicks on Add File button
+      B-->>B: web app updates the file list
+    end
+    A->>B: User clicks on Merge Files button
+    B->>C: POST request /mergepdf
+    alt success
+      C-->>C: PDF file created
+      C->>D: Uploads file to storage location
+      D-->>C: response 200 OK<br/>{ attrs: fileUrl }
+      C-->>B: response 200 OK<br/>{ message: 'Files merged successfully', attrs: { fileUrl }}
+      B-->>B: web app displays download button
+      A->>B: User clicks on download file button to complete operation
+      B-->>B: web app downloads file to user computer
+    else failure
+      C-->>C: Error creating PDF file
+      C-->>B: response Error 500
+      B-->>B: web app displays error message
     end
 ```
