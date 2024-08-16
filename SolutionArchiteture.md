@@ -1,0 +1,1 @@
+# PDF Editor Solution Architecture

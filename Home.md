@@ -47,7 +47,7 @@ The web application must cater to the following functional requirements.
 | 5.35 | Receive an email with the downloadable link once a successful action has been performed                        | Notifications      | Must        |
 | 5.36 | Receive an email when a subscription is cancelled                                                              | Notifications      | Must        |
 | 5.37 | Receive an email when a subscription is updated                                                                | Notifications      | Must        |
-| 5.38 | Receive an email when the password is changed                                                                  | Notifcations       | Must        |
+| 5.38 | Receive an email when the password is changed                                                                  | Notifications      | Must        |
 
 ## Non-Functional Requirements
 
