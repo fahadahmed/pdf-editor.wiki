@@ -7,6 +7,11 @@ The Merge PDF function allows an authenticated user to upload multiple PDF docum
 - When developing the feature it would be assumed that the user is an authenticated user and no check would be made on the route to confirm the user is valid or not.
 - The user authentication, app check and other validation logic will be built outside of the function
 
+## Logical Diagram
+
+![Image](./assets/logical-arch-merge-pdfs.drawio.png)\
+_Fig 1. Logical flow for merging PDF documents_
+
 ## Sequence Diagram
 
 ```mermaid
